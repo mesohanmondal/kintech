@@ -81,9 +81,10 @@ export function SiteHeader() {
               alt=""
               width={40}
               height={40}
+              priority
               className="size-10"
             />
-            <span className="font-display text-xl font-bold text-ink tracking-tight">
+            <span className="font-display text-xl font-bold text-accent tracking-tight">
               Kintech
             </span>
           </span>
@@ -101,6 +102,14 @@ export function SiteHeader() {
               )}
             >
               {item.label}
+              {!isActive(item.href) ? (
+                <m.span
+                  className="absolute -bottom-px left-1/2 -translate-x-1/2 h-px bg-accent/60 origin-left"
+                  initial={{ scaleX: 0 }}
+                  whileHover={{ scaleX: 1 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 25 }}
+                />
+              ) : null}
               {isActive(item.href) ? (
                 <m.span
                   layoutId="primary-navigation-active"

@@ -11,10 +11,12 @@ import {
   ProjectGrid,
   SectionTitle,
   SiteFooter,
+  StatsStrip,
   TestimonialsSection,
 } from "@/components/site/shared-sections";
 import { Container } from "@/components/ui/container";
 import { Link } from "@/i18n/navigation";
+import { OurTeamMembers } from "@/components/site/our-team-members";
 import type { AppLocale } from "@/i18n/routing";
 import { ICONS } from "@/lib/constants";
 import { localizedMetadata } from "@/lib/metadata";
@@ -136,8 +138,10 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
         </Container>
       </section>
 
+      <StatsStrip />
       <JourneySection />
       <AchievementsSection />
+      <OurTeamMembers />
       <TestimonialsSection />
       <CtaSection />
       <SiteFooter />

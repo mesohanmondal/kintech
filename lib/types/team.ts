@@ -19,6 +19,7 @@ export interface TeamMember {
   socialLinks: SocialLinks;
   featured: boolean;
   displayOrder: number;
+  portfolioUrl?: string;
 }
 
 export type LeadershipMember = TeamMember;

@@ -7,9 +7,12 @@ import {
   m,
   MotionConfig,
   useReducedMotion,
+  useInView,
 } from "framer-motion";
 import type { ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 
+import { cn } from "@/lib/cn";
 import { usePathname } from "@/i18n/navigation";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -32,10 +35,17 @@ export function PageTransition({ children }: { children: ReactNode }) {
     <AnimatePresence mode="wait" initial={false}>
       <m.div
         key={pathname}
-        initial={reduceMotion ? false : { opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        exit={reduceMotion ? undefined : { opacity: 0, y: -6 }}
-        transition={{ duration: reduceMotion ? 0 : 0.42, ease }}
+        initial={reduceMotion ? false : { opacity: 0, y: 24, scale: 0.985 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        exit={
+          reduceMotion
+            ? undefined
+            : { opacity: 0, y: -16, scale: 0.99, transition: { duration: 0.3 } }
+        }
+        transition={{
+          duration: reduceMotion ? 0 : 0.55,
+          ease,
+        }}
       >
         {children}
       </m.div>
@@ -57,10 +67,21 @@ export function Reveal({
   className,
   delay = 0,
   direction = "up",
-  distance = 28,
-  amount = 0.18,
+  distance = 40,
+  amount = 0.08,
 }: RevealProps) {
   const reduceMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [hasMounted, setHasMounted] = useState(false);
+  const isInView = useInView(ref, { once: false, amount });
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setHasMounted(true);
+    }, reduceMotion ? 0 : 150 + delay * 1000);
+    return () => clearTimeout(timer);
+  }, [reduceMotion, delay]);
+
   const offsets = {
     up: { x: 0, y: distance },
     down: { x: 0, y: -distance },
@@ -69,17 +90,38 @@ export function Reveal({
     none: { x: 0, y: 0 },
   };
 
+  const cssMap = {
+    up: "fade-in-up",
+    down: "fade-in-down",
+    left: "fade-in-left",
+    right: "fade-in-right",
+    none: "fade-in-up",
+  };
+
+  const start = offsets[direction];
+  const shouldShow = reduceMotion || hasMounted || isInView;
+
   return (
     <m.div
-      className={className}
-      initial={
-        reduceMotion
-          ? false
-          : { opacity: 0, ...offsets[direction] }
+      ref={ref}
+      className={cn(cssMap[direction], className)}
+      initial={reduceMotion ? false : { opacity: 0, ...start }}
+      animate={
+        shouldShow
+          ? { opacity: 1, x: 0, y: 0 }
+          : { opacity: 0, ...start }
       }
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, amount }}
-      transition={{ delay: reduceMotion ? 0 : delay, duration: reduceMotion ? 0 : 0.72, ease }}
+      whileInView={
+        reduceMotion
+          ? undefined
+          : { opacity: 1, x: 0, y: 0 }
+      }
+      viewport={{ amount }}
+      transition={{
+        delay: reduceMotion ? 0 : delay,
+        duration: reduceMotion ? 0 : 0.8,
+        ease,
+      }}
     >
       {children}
     </m.div>
@@ -98,17 +140,29 @@ export function Stagger({
   children,
   className,
   delay = 0,
-  stagger = 0.09,
-  amount = 0.12,
+  stagger = 0.1,
+  amount = 0.1,
 }: StaggerProps) {
   const reduceMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [hasMounted, setHasMounted] = useState(false);
+  const isInView = useInView(ref, { once: false, amount });
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setHasMounted(true);
+    }, reduceMotion ? 0 : 150 + delay * 1000);
+    return () => clearTimeout(timer);
+  }, [reduceMotion, delay]);
 
   return (
     <m.div
+      ref={ref}
       className={className}
       initial={reduceMotion ? false : "hidden"}
-      whileInView="visible"
-      viewport={{ once: true, amount }}
+      animate={
+        reduceMotion || hasMounted || isInView ? "visible" : "hidden"
+      }
       variants={{
         hidden: {},
         visible: {
@@ -132,19 +186,29 @@ export function StaggerItem({
   className?: string;
 }) {
   const reduceMotion = useReducedMotion();
+  const [hasMounted, setHasMounted] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setHasMounted(true);
+    }, reduceMotion ? 0 : 100);
+    return () => clearTimeout(timer);
+  }, [reduceMotion]);
 
   return (
     <m.div
       className={className}
       variants={{
-        hidden: reduceMotion ? { opacity: 1 } : { opacity: 0, y: 26, scale: 0.985 },
+        hidden: { opacity: 0, y: 24, scale: 0.985 },
         visible: {
           opacity: 1,
           y: 0,
           scale: 1,
-          transition: { duration: reduceMotion ? 0 : 0.62, ease },
+          transition: { duration: reduceMotion ? 0 : 0.7, ease },
         },
       }}
+      initial={reduceMotion ? false : "hidden"}
+      animate={reduceMotion || hasMounted ? "visible" : "hidden"}
     >
       {children}
     </m.div>
@@ -154,8 +218,8 @@ export function StaggerItem({
 export function Float({
   children,
   className,
-  distance = 12,
-  duration = 5.5,
+  distance = 10,
+  duration = 6,
 }: {
   children: ReactNode;
   className?: string;
@@ -170,7 +234,7 @@ export function Float({
       animate={
         reduceMotion
           ? undefined
-          : { y: [0, -distance, 0], rotate: [0, 0.6, 0] }
+          : { y: [0, -distance, 0], rotate: [0, 0.5, 0] }
       }
       transition={{ duration, ease: "easeInOut", repeat: Infinity }}
     >
@@ -191,9 +255,9 @@ export function HoverLift({
   return (
     <m.div
       className={className}
-      whileHover={reduceMotion ? undefined : { y: -7, scale: 1.01 }}
+      whileHover={reduceMotion ? undefined : { y: -6, scale: 1.01 }}
       whileTap={reduceMotion ? undefined : { scale: 0.985 }}
-      transition={{ type: "spring", stiffness: 260, damping: 24 }}
+      transition={{ type: "spring", stiffness: 300, damping: 22 }}
     >
       {children}
     </m.div>

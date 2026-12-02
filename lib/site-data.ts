@@ -29,12 +29,12 @@ export type FeaturedItem = {
 };
 
 export const featuredItems: readonly FeaturedItem[] = [
-  { id: "product-design", title: "REPLACE_WITH_FEATURED_PRODUCT_DESIGN_TITLE", image: HOME_FEATURED_IMAGES["product-design"] },
-  { id: "brand-experience", title: "REPLACE_WITH_FEATURED_BRAND_EXPERIENCE_TITLE", image: HOME_FEATURED_IMAGES["brand-experience"] },
-  { id: "mobile-products", title: "REPLACE_WITH_FEATURED_MOBILE_PRODUCTS_TITLE", image: HOME_FEATURED_IMAGES["mobile-products"] },
-  { id: "conversion-platforms", title: "REPLACE_WITH_FEATURED_CONVERSION_PLATFORMS_TITLE", image: HOME_FEATURED_IMAGES["conversion-platforms"] },
-  { id: "digital-systems", title: "REPLACE_WITH_FEATURED_DIGITAL_SYSTEMS_TITLE", image: HOME_FEATURED_IMAGES["digital-systems"] },
-  { id: "growth-websites", title: "REPLACE_WITH_FEATURED_GROWTH_WEBSITES_TITLE", image: HOME_FEATURED_IMAGES["growth-websites"] },
+  { id: "product-design", title: "Product Design", image: HOME_FEATURED_IMAGES["product-design"] },
+  { id: "brand-experience", title: "Brand Experience", image: HOME_FEATURED_IMAGES["brand-experience"] },
+  { id: "mobile-products", title: "Mobile Products", image: HOME_FEATURED_IMAGES["mobile-products"] },
+  { id: "conversion-platforms", title: "Conversion Platforms", image: HOME_FEATURED_IMAGES["conversion-platforms"] },
+  { id: "digital-systems", title: "Digital Systems", image: HOME_FEATURED_IMAGES["digital-systems"] },
+  { id: "growth-websites", title: "Growth Websites", image: HOME_FEATURED_IMAGES["growth-websites"] },
 ];
 
 export const homeProjectIds: ProjectId[] = [

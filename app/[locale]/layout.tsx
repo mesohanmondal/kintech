@@ -13,6 +13,7 @@ import {
   MotionProvider,
   PageTransition,
 } from "@/components/motion/motion-system";
+import { LenisScroll } from "@/components/motion/lenis-scroll";
 import { SiteHeader } from "@/components/site/site-header";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/metadata";
@@ -78,7 +79,9 @@ export default async function LocaleLayout({
               Skip to content
             </a>
             <SiteHeader />
-            <PageTransition>{children}</PageTransition>
+            <LenisScroll>
+              <PageTransition>{children}</PageTransition>
+            </LenisScroll>
           </MotionProvider>
         </NextIntlClientProvider>
       </body>

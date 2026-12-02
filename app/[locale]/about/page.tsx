@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/motion-system";
 import {
+  AchievementsSection,
   CtaSection,
   InteriorHero,
   JourneySection,
@@ -93,6 +94,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
 
       <JourneySection />
       <StatsStrip className="border-y border-border/40" />
+      <AchievementsSection />
       <TestimonialsSection />
       <OurTeamMembers />
       <CtaSection />

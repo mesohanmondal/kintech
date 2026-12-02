@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import {
   HoverLift,
+  Reveal,
   Stagger,
   StaggerItem,
 } from "@/components/motion/motion-system";
@@ -62,48 +63,59 @@ export default async function HomePage({ params }: HomePageProps) {
         />
         <Container className="relative grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="relative z-10 max-w-3xl">
-            <p className="mb-5 font-sans text-xs font-medium uppercase tracking-[0.3em] text-accent">
-              {t("hero.eyebrow")}
-            </p>
-            <h1 className="font-display text-[clamp(3.2rem,7vw,6.4rem)] leading-[0.98] tracking-[-0.04em] text-foreground">
-              {t("hero.lineOne")} <span className="text-accent">{t("hero.accent")}</span>{" "}
-              {t("hero.lineTwo")}
-            </h1>
-            <p className="mt-7 max-w-2xl font-sans text-body leading-7 text-muted sm:text-body-lg">
-              {t("hero.description")}
-            </p>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex min-h-14 items-center rounded-pill bg-accent px-8 font-sans font-medium text-background transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
-                {t("hero.primary")}
-              </Link>
-              <Link
-                href="/portfolio"
-                className="inline-flex min-h-14 items-center gap-3 px-4 font-sans text-foreground transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
-                {t("hero.secondary")}
-                <span aria-hidden="true">→</span>
-              </Link>
-            </div>
+            <Reveal direction="up" distance={20} delay={0}>
+              <p className="mb-5 font-sans text-xs font-medium uppercase tracking-[0.3em] text-accent">
+                {t("hero.eyebrow")}
+              </p>
+            </Reveal>
+            <Reveal direction="up" distance={30} delay={0.08}>
+              <h1 className="font-display text-[clamp(3.2rem,7vw,6.4rem)] leading-[0.98] tracking-[-0.04em] text-foreground">
+                {t("hero.lineOne")} <span className="text-accent">{t("hero.accent")}</span>{" "}
+                {t("hero.lineTwo")}
+              </h1>
+            </Reveal>
+            <Reveal direction="up" distance={20} delay={0.16}>
+              <p className="mt-7 max-w-2xl font-sans text-body leading-7 text-muted sm:text-body-lg">
+                {t("hero.description")}
+              </p>
+            </Reveal>
+            <Reveal direction="up" distance={20} delay={0.24}>
+              <div className="mt-9 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/contact"
+                  className="inline-flex min-h-14 items-center rounded-pill bg-accent px-8 font-sans font-medium text-background transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  {t("hero.primary")}
+                </Link>
+                <Link
+                  href="/portfolio"
+                  className="inline-flex min-h-14 items-center gap-3 px-4 font-sans text-foreground transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  {t("hero.secondary")}
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </Reveal>
           </div>
 
           <div className="relative min-h-112 lg:min-h-152 xl:min-h-160">
-            <p
-              aria-hidden="true"
-              className="absolute left-1/2 top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-display text-[clamp(8rem,21vw,18rem)] leading-none text-transparent [-webkit-text-stroke:1px_#1c4a42]"
-            >
-              KINTECH
-            </p>
-            <Image
-              src={ILLUSTRATIONS.hero}
-              alt={t("hero.imageAlt")}
-              fill
-              preload
-              sizes="(max-width: 1024px) 88vw, 46vw"
-              className="object-contain object-center"
-            />
+            <Reveal direction="up" distance={30} delay={0.12}>
+              <p
+                aria-hidden="true"
+                className="absolute left-1/2 top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-display text-[clamp(8rem,21vw,18rem)] leading-none text-transparent [-webkit-text-stroke:1px_#1c4a42]"
+              >
+                KINTECH
+              </p>
+              <Image
+                src={ILLUSTRATIONS.hero}
+                alt={t("hero.imageAlt")}
+                width={865}
+                height={360}
+                priority
+                sizes="(max-width: 1024px) 88vw, 46vw"
+                className="w-full h-auto object-contain object-center"
+              />
+            </Reveal>
           </div>
         </Container>
       </section>

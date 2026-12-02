@@ -454,8 +454,8 @@ export async function CtaSection() {
             </Link>
           </Reveal>
           <Float
-            className="absolute -bottom-12 -right-20 w-44 opacity-45 sm:-bottom-20 sm:-right-10 sm:w-72 sm:opacity-100 lg:-bottom-36 lg:right-0 lg:w-[32rem]"
-            distance={10}
+            className="absolute inset-y-0 right-0 flex items-center justify-center opacity-45 sm:opacity-100 lg:static lg:mt-0 lg:mb-0 lg:ml-8 lg:mr-0 lg:h-full"
+            distance={0}
             duration={6.5}
           >
             <Image
@@ -463,8 +463,8 @@ export async function CtaSection() {
               alt=""
               width={420}
               height={630}
-              sizes="(max-width: 1024px) 60vw, 32vw"
-              className="h-auto w-full"
+              sizes="(max-width: 1024px) 50vw, 30vw"
+              className="h-auto w-full max-h-[60vh] sm:w-72 sm:h-auto lg:w-[30rem] lg:h-auto"
             />
           </Float>
         </div>

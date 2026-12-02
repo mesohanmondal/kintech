@@ -3,14 +3,17 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { PortfolioGrid } from "@/components/site/portfolio-grid";
 import {
+  AchievementsSection,
   CtaSection,
   InteriorHero,
+  JourneySection,
   SectionTitle,
   SiteFooter,
   StatsStrip,
   TestimonialsSection,
 } from "@/components/site/shared-sections";
 import { Container } from "@/components/ui/container";
+import { OurTeamMembers } from "@/components/site/our-team-members";
 import type { AppLocale } from "@/i18n/routing";
 import { localizedMetadata } from "@/lib/metadata";
 
@@ -56,6 +59,9 @@ export default async function PortfolioPage({ params }: PortfolioPageProps) {
       </section>
 
       <StatsStrip />
+      <JourneySection />
+      <AchievementsSection />
+      <OurTeamMembers />
       <TestimonialsSection />
       <CtaSection />
       <SiteFooter />
