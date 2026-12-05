@@ -1,0 +1,588 @@
+{
+  "Metadata": {
+    "default": {
+      "title": "KinTech - Digital products built for real growth",
+      "description": "KinTech is a digital product agency creating thoughtful brands, websites, apps, and growth systems.",
+      "keywords": "digital agency,web development,UI UX design,mobile apps,brand strategy,digital marketing"
+    },
+    "home": {
+      "title": "Digital products built for real growth",
+      "description": "Strategy, design, and engineering for ambitious teams ready to turn ideas into useful digital products."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Explore KinTech's strategy, product design, web development, and growth services."
+    },
+    "about": {
+      "title": "About",
+      "description": "Meet the multidisciplinary team and principles behind KinTech's digital work."
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "See selected websites, mobile products, brand systems, and digital experiences created by KinTech."
+    },
+    "project": {
+      "title": "Nova Tech case study",
+      "description": "See how KinTech redesigned Nova Tech's product experience from research through launch.",
+      "caseTitle": "{project} case study",
+      "caseDescription": "Explore the strategy, design, and delivery behind {project}."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Tell KinTech about your next website, app, brand, or digital product."
+    },
+    "signIn": {
+      "title": "Sign in",
+      "description": "Access the KinTech client workspace."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "description": "Create a KinTech client workspace account."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How KinTech handles contact details, project information, and website data."
+    }
+  },
+  "Nav": {
+    "homeLabel": "KinTech home",
+    "primaryLabel": "Primary navigation",
+    "mobileLabel": "Mobile navigation",
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact",
+    "getInTouch": "Get in Touch",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Common": {
+    "stats": {
+      "label": "KinTech at a glance",
+      "projects": {
+        "value": "150+",
+        "label": "Projects completed"
+      },
+      "satisfaction": {
+        "value": "98%",
+        "label": "Client satisfaction"
+      },
+      "experience": {
+        "value": "5+",
+        "label": "Years of experience"
+      },
+      "support": {
+        "value": "24/7",
+        "label": "Support available"
+      }
+    },
+    "journey": {
+      "title": "Our Journey",
+      "description": "A clear, collaborative process keeps every decision connected to your users and business goals.",
+      "steps": {
+        "discover": {
+          "title": "Discover",
+          "description": "We align on goals, audiences, constraints, and the opportunity worth solving."
+        },
+        "define": {
+          "title": "Define",
+          "description": "Research becomes a focused roadmap, content plan, and measurable success criteria."
+        },
+        "create": {
+          "title": "Create",
+          "description": "Designers and engineers build, test, and refine the experience together."
+        },
+        "deliver": {
+          "title": "Deliver",
+          "description": "We launch carefully, measure real usage, and keep improving what matters."
+        }
+      }
+    },
+    "achievements": {
+      "title": "Our Achievements",
+      "description": "Five years of steady craft, trusted partnerships, and measurable product outcomes have shaped the studio we are today.",
+      "items": {
+        "agency": {
+          "title": "Best Digital Agency",
+          "description": "Recognized for combining strong product thinking with dependable delivery."
+        },
+        "innovation": {
+          "title": "Innovation in Design",
+          "description": "Useful ideas made practical."
+        },
+        "satisfaction": {
+          "title": "Client Satisfaction Leader",
+          "description": "Long-term partnerships built on trust."
+        },
+        "growth": {
+          "title": "Growth Company of the Year",
+          "description": "Results that move businesses forward."
+        }
+      }
+    },
+    "team": {
+      "eyebrow": "Small team · senior craft",
+      "title": "People Who Make It Happen",
+      "description": "A focused group of strategists, designers, and engineers who stay close to the work from the first workshop through launch.",
+      "members": {
+        "khadija": {
+          "name": "Khadija Khatun",
+          "role": "UI/UX Designer"
+        },
+        "sohan": {
+          "name": "Sohan Mondal",
+          "role": "Web Developer"
+        },
+        "tarek": {
+          "name": "Tarek Torofder",
+          "role": "Video Editor"
+        },
+        "tanjir": {
+          "name": "Tanjir Hassan",
+          "role": "Brand Strategy"
+        }
+      }
+    },
+    "founder": {
+      "label": "Founder profile",
+      "imageAlt": "Alex Rivera, KinTech founder and strategy director",
+      "name": "Alex Rivera",
+      "role": "Founder & Strategy Director",
+      "eyebrow": "A note from the founder",
+      "titleBefore": "Technology should feel",
+      "titleAccent": "decidedly human.",
+      "quote": "KinTech began with a simple belief: the strongest digital products are not the loudest. They are the clearest, most useful, and most thoughtfully made.",
+      "missionLabel": "Mission",
+      "missionTitle": "Make ambitious ideas useful",
+      "missionBody": "Turn complex challenges into clear digital experiences that create meaningful value for people and businesses.",
+      "visionLabel": "Vision",
+      "visionTitle": "Raise the standard for digital craft",
+      "visionBody": "Build a studio where strategy, design, and engineering work as one disciplined, deeply collaborative practice.",
+      "principles": {
+        "clarity": "Clarity over noise",
+        "craft": "Craft with purpose",
+        "momentum": "Momentum through partnership"
+      }
+    },
+    "testimonials": {
+      "title": "Experiences That Inspire",
+      "select": "Show testimonial from {name}",
+      "recent": "Recent project",
+      "rating": "Five out of five stars",
+      "previous": "Previous testimonial",
+      "next": "Next testimonial",
+      "items": {
+        "0": {
+          "name": "Amina Rahman",
+          "role": "Founder, Northstar Labs",
+          "quote": "KinTech brought structure to a difficult product idea and turned it into an experience our customers understood immediately."
+        },
+        "1": {
+          "name": "Olivia Bennett",
+          "role": "Marketing Director, Halo",
+          "quote": "The team listened closely, challenged the right assumptions, and delivered a brand and website that finally feel like us."
+        },
+        "2": {
+          "name": "Noah Williams",
+          "role": "Product Lead, Loop",
+          "quote": "Every sprint was focused and transparent. We launched on schedule with a faster, clearer product and a system we can extend."
+        },
+        "3": {
+          "name": "Ethan Cole",
+          "role": "Co-founder, Wellnest",
+          "quote": "They made a complex health platform feel calm and approachable without losing the depth our users needed."
+        },
+        "4": {
+          "name": "Daniel Carter",
+          "role": "CEO, Nova Tech",
+          "quote": "Within weeks of launch, product engagement improved and support questions dropped. The new experience simply makes sense."
+        },
+        "5": {
+          "name": "Arjun Mehta",
+          "role": "Operations, Flowly",
+          "quote": "KinTech worked like part of our own team. The process was practical, collaborative, and grounded in business outcomes."
+        },
+        "6": {
+          "name": "Liam Walker",
+          "role": "Creative Director, Vertex",
+          "quote": "The visual system is distinctive, flexible, and easy for our internal team to use. That balance is rare."
+        },
+        "7": {
+          "name": "Mateo Silva",
+          "role": "Founder, Aurum",
+          "quote": "Our conversion path is clearer, the mobile experience is much faster, and the launch exceeded our targets."
+        },
+        "8": {
+          "name": "Zara Thompson",
+          "role": "Growth Lead, Canvas",
+          "quote": "They connected our brand, content, and product into one coherent journey. The impact was visible from day one."
+        }
+      }
+    },
+    "cta": {
+      "lineOne": "Let's Build",
+      "lineTwo": "Something",
+      "accent": "Amazing",
+      "description": "Share a little about your idea and we will help you find the clearest path from first conversation to launch.",
+      "submit": "Start a conversation"
+    },
+    "footer": {
+      "homeLabel": "KinTech home",
+      "description": "KinTech is a strategy, design, and engineering studio helping ambitious teams build digital products people want to use.",
+      "availability": "Available worldwide",
+      "location": "Remote-first studio",
+      "servicesTitle": "Services",
+      "companyTitle": "Company",
+      "services": {
+        "development": "Web Development",
+        "design": "UI/UX Design",
+        "marketing": "Digital Marketing",
+        "brand": "Brand Strategy"
+      },
+      "company": {
+        "about": "About Us",
+        "privacy": "Privacy Policy",
+        "portfolio": "Portfolio"
+      },
+      "privacyLabel": "Privacy Policy",
+      "disclaimerLabel": "Disclaimer",
+      "copyright": "Copyright © KinTech. All rights reserved."
+    }
+  },
+  "Projects": {
+    "categories": {
+      "web": "Web Development",
+      "mobile": "Mobile Apps",
+      "website": "Websites",
+      "seo": "Growth & SEO"
+    },
+    "items": {
+      "nova-architecture": {
+        "title": "Nova Architecture"
+      },
+      "flowly-workspace": {
+        "title": "Flowly Workspace"
+      },
+      "social-loop": {
+        "title": "Social Loop"
+      },
+      "streamline-live": {
+        "title": "Streamline Live"
+      },
+      "courtside-collect": {
+        "title": "Courtside Collect"
+      },
+      "orbit-commerce": {
+        "title": "Orbit Commerce"
+      },
+      "canvas-studio": {
+        "title": "Canvas Studio"
+      },
+      "aurum-market": {
+        "title": "Aurum Market"
+      },
+      "vision-xr": {
+        "title": "Vision XR"
+      },
+      "pulse-mobile": {
+        "title": "Pulse Mobile"
+      },
+      "securely": {
+        "title": "Securely"
+      }
+    }
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Independent digital product studio",
+      "lineOne": "Turning",
+      "accent": "Ideas",
+      "lineTwo": "Into Digital Reality",
+      "description": "We combine product strategy, expressive design, and dependable engineering to create digital experiences that earn attention and drive growth.",
+      "primary": "Start a Project",
+      "secondary": "See Our Work",
+      "imageAlt": "KinTech designer pointing toward the project call to action"
+    },
+    "projects": {
+      "title": "Our Projects",
+      "description": "Selected product experiences where strategy, story, and technology work as one.",
+      "showAll": "Show All"
+    },
+    "featured": {
+      "title": "Featured Services",
+      "description": "Flexible capabilities for moving from an early idea to a confident launch and beyond.",
+      "showAll": "See Services",
+      "items": {
+        "product-design": {
+          "title": "Product Design",
+          "description": "Research-led interfaces that make complex products feel simple."
+        },
+        "brand-experience": {
+          "title": "Brand Experience",
+          "description": "Distinctive systems that stay consistent across every touchpoint."
+        },
+        "mobile-products": {
+          "title": "Mobile Products",
+          "description": "Focused app experiences built around real customer behavior."
+        },
+        "conversion-platforms": {
+          "title": "Conversion Platforms",
+          "description": "Fast, accessible websites designed to turn interest into action."
+        },
+        "digital-systems": {
+          "title": "Digital Systems",
+          "description": "Scalable design and development foundations for growing teams."
+        },
+        "growth-websites": {
+          "title": "Growth Websites",
+          "description": "Content, SEO, and analytics aligned around sustainable momentum."
+        }
+      }
+    }
+  },
+  "Services": {
+    "hero": {
+      "ghost": "Services",
+      "before": "Turning Your",
+      "accent": "Vision",
+      "after": "Into Reality"
+    },
+    "solutions": {
+      "title": "Creative Design Solutions",
+      "description": "A connected team for defining the right problem, shaping the experience, and shipping the solution.",
+      "items": {
+        "development": {
+          "title": "Web Development",
+          "description": "Fast, resilient digital platforms built with maintainable systems and careful front-end craft.",
+          "points": {
+            "0": "Modern web applications",
+            "1": "Responsive marketing sites",
+            "2": "CMS and commerce",
+            "3": "Performance optimization"
+          }
+        },
+        "strategy": {
+          "title": "Product Strategy",
+          "description": "Evidence before assumptions, with a shared roadmap that connects user needs and business outcomes.",
+          "points": {
+            "0": "User research",
+            "1": "Journey mapping",
+            "2": "Rapid prototyping",
+            "3": "Design systems"
+          }
+        },
+        "growth": {
+          "title": "Digital Growth",
+          "description": "Content, campaigns, and measurement that help the right audience find and trust your product.",
+          "points": {
+            "0": "SEO foundations",
+            "1": "Content strategy",
+            "2": "Conversion design",
+            "3": "Analytics and testing"
+          }
+        }
+      }
+    },
+    "projects": {
+      "title": "Our Projects",
+      "description": "A selection of recent platforms and product experiences delivered across industries.",
+      "showAll": "Show All"
+    }
+  },
+  "About": {
+    "hero": {
+      "ghost": "About",
+      "before": "The People Behind The",
+      "accent": "Pixels"
+    },
+    "values": {
+      "title": "Our Dream to Reality",
+      "description": "We started KinTech to make ambitious digital work feel more human, more collaborative, and more useful.",
+      "items": {
+        "vision": {
+          "title": "Shared Vision",
+          "description": "We begin by creating a common understanding of what success means and why the work matters."
+        },
+        "craft": {
+          "title": "Careful Craft",
+          "description": "Every interaction, word, and line of code receives the attention needed to feel intentional."
+        },
+        "partnership": {
+          "title": "True Partnership",
+          "description": "You work directly with the people doing the work, with honest communication at every step."
+        },
+        "clarity": {
+          "title": "Useful Clarity",
+          "description": "We remove noise, explain decisions, and keep teams focused on the highest-value problems."
+        },
+        "impact": {
+          "title": "Measurable Impact",
+          "description": "Beautiful work matters most when it improves a real customer or business outcome."
+        },
+        "evolution": {
+          "title": "Continuous Evolution",
+          "description": "Launch is a beginning. We learn from real behavior and keep making the product stronger."
+        }
+      }
+    }
+  },
+  "Portfolio": {
+    "hero": {
+      "ghost": "Portfolio",
+      "before": "A Glimpse Into Our",
+      "accent": "Creative",
+      "after": "World"
+    },
+    "showcase": {
+      "title": "Innovation on Display",
+      "description": "Explore selected work across product strategy, digital design, engineering, and growth."
+    },
+    "filterLabel": "Filter projects",
+    "categories": {
+      "all": "All Projects",
+      "web": "Web Development",
+      "mobile": "Mobile Apps",
+      "website": "Websites",
+      "seo": "SEO"
+    },
+    "empty": "No projects match this filter yet."
+  },
+  "Project": {
+    "hero": {
+      "category": "UI/UX · Product design",
+      "title": "Reimagining Digital Experience",
+      "client": "Nova Tech",
+      "clientLabel": "Selected client work",
+      "date": "April 2025",
+      "imageAlt": "KinTech product designer reviewing the Nova Tech interface"
+    },
+    "overview": {
+      "title": "Project Overview",
+      "description": "Nova Tech needed one clear experience across a growing product suite. We simplified navigation, rebuilt the design language, and created a scalable front-end foundation that lets the team ship with confidence.",
+      "dynamicDescription": "{project} needed one clear experience across a growing digital product. We simplified the journey, rebuilt the visual language, and created a scalable foundation that lets the team move with confidence.",
+      "stats": {
+        "timeline": {
+          "value": "4",
+          "label": "Weeks"
+        },
+        "services": {
+          "value": "2",
+          "label": "UX/UI and development"
+        },
+        "team": {
+          "value": "5",
+          "label": "Designers and developers"
+        },
+        "rating": {
+          "value": "4.9",
+          "label": "Client rating"
+        }
+      }
+    },
+    "process": {
+      "title": "Design Process",
+      "description": "A focused four-step process helped us move quickly without skipping the decisions that shape product quality."
+    },
+    "system": {
+      "title": "Design System",
+      "description": "A compact visual and component system keeps every Nova Tech experience recognizable, accessible, and easy to extend.",
+      "typography": "Typography",
+      "headingOne": "Heading 1",
+      "headingTwo": "Heading 2",
+      "paragraph": "Clear, readable paragraph styles",
+      "primaryFont": "Primary font",
+      "secondaryFont": "Secondary font",
+      "color": "Color",
+      "technology": "Technology"
+    },
+    "related": {
+      "title": "Related Projects",
+      "description": "More digital products shaped through the same strategy, design, and engineering partnership."
+    }
+  },
+  "Contact": {
+    "hero": {
+      "ghost": "Contact",
+      "before": "Reach Out, Let's",
+      "accent": "Collaborate"
+    },
+    "intro": {
+      "title": "Let's Talk About Your Idea",
+      "description": "Tell us what you are building, where you are stuck, and what a successful outcome would look like. We usually reply within one business day.",
+      "availability": "Available for selected projects worldwide",
+      "location": "Remote-first collaboration"
+    },
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "message": "Project details",
+      "messagePlaceholder": "What would you like to create?",
+      "submit": "Get in Touch",
+      "emailSubject": "Project inquiry from {name}",
+      "emailName": "Name",
+      "emailAddress": "Email",
+      "openingEmail": "Opening your email app..."
+    }
+  },
+  "Auth": {
+    "imageAlt": "KinTech guide pointing toward the account form",
+    "signUpTitle": "Create your workspace",
+    "signInTitle": "Welcome back",
+    "signUpIntro": "Create a client workspace account to keep project decisions, files, and progress in one place.",
+    "signInIntro": "Sign in to review project progress, feedback, and shared deliverables.",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 8 characters",
+    "confirmPassword": "Confirm password",
+    "confirmPasswordPlaceholder": "Repeat your password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "termsPrefix": "I agree to the",
+    "termsLink": "terms and privacy policy",
+    "forgotPassword": "Forgot password?",
+    "orContinue": "Or continue",
+    "withGoogle": "Continue with Google",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "hasAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "passwordMismatch": "The passwords do not match.",
+    "secureProviderNotice": "Form validated. Secure account delivery requires the production identity provider.",
+    "googleProviderNotice": "Google sign-in requires production OAuth credentials."
+  },
+  "NotFound": {
+    "title": "This page wandered off",
+    "description": "The address may have changed, or the page no longer exists.",
+    "backHome": "Back to Home",
+    "imageAlt": "A puzzled KinTech designer sitting beneath a 404 message"
+  },
+  "Privacy": {
+    "heroBefore": "Privacy with",
+    "heroAccent": "Clarity",
+    "intro": "This policy explains what information KinTech receives through this website and how it is used.",
+    "updated": "Last updated: November 22, 2026",
+    "informationTitle": "Information we receive",
+    "informationBody": "When you contact us, we receive the name, email address, and project details you choose to share. Standard hosting logs may also record technical information such as browser type, IP address, and requested pages for security and reliability.",
+    "useTitle": "How we use it",
+    "useBody": "We use submitted information only to respond to inquiries, evaluate potential work, deliver agreed services, protect the website, and meet legal obligations. We do not sell personal information.",
+    "retentionTitle": "Retention and your choices",
+    "retentionBody": "Inquiry records are kept only as long as they are useful for the conversation or required by law. You can request access, correction, or deletion by emailing hello@kintech.agency.",
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerBody": "Portfolio examples and performance figures describe selected work and do not guarantee identical outcomes. External platforms and email clients operate under their own terms and privacy policies.",
+    "contactTitle": "Privacy contact",
+    "contactBody": "Questions about this policy can be sent to hello@kintech.agency."
+  },
+  "Ui": {
+    "openModal": "Open dialog",
+    "closeModal": "Close dialog",
+    "modalTitle": "Start a project",
+    "modalDescription": "Tell us what you are building and we will help you shape the next step.",
+    "previous": "Previous",
+    "next": "Next",
+    "selectPlaceholder": "Choose one"
+  }
+}

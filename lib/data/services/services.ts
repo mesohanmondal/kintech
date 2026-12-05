@@ -1,0 +1,55 @@
+import type { Service } from "@/lib/types";
+
+export const services: readonly Service[] = [
+  {
+    id: "development",
+    slug: "development",
+    title: "Web Development",
+    shortDescription: "Fast, resilient digital platforms built with maintainable systems and careful front-end craft.",
+    fullDescription: "We build modern web applications, responsive marketing sites, CMS and commerce platforms, and performance-optimized experiences that scale with your business.",
+    icon: "/assets/icons/icon-service-browser.svg",
+    features: [
+      "Modern web applications",
+      "Responsive marketing sites",
+      "CMS and commerce",
+      "Performance optimization",
+    ],
+    technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    displayOrder: 1,
+    featured: true,
+  },
+  {
+    id: "strategy",
+    slug: "strategy",
+    title: "Product Strategy",
+    shortDescription: "Evidence before assumptions, with a shared roadmap that connects user needs and business outcomes.",
+    fullDescription: "We start with user research, journey mapping, and rapid prototyping to define the right problem before designing and shipping the solution.",
+    icon: "/assets/icons/icon-service-browser.svg",
+    features: [
+      "User research",
+      "Journey mapping",
+      "Rapid prototyping",
+      "Design systems",
+    ],
+    technologies: ["Figma", "Miro", "Notion", "Maze"],
+    displayOrder: 2,
+    featured: true,
+  },
+  {
+    id: "growth",
+    slug: "growth",
+    title: "Digital Growth",
+    shortDescription: "Content, campaigns, and measurement that help the right audience find and trust your product.",
+    fullDescription: "SEO foundations, content strategy, conversion design, and analytics & testing to turn interest into sustainable momentum.",
+    icon: "/assets/icons/icon-service-browser.svg",
+    features: [
+      "SEO foundations",
+      "Content strategy",
+      "Conversion design",
+      "Analytics and testing",
+    ],
+    technologies: ["Google Analytics", "Search Console", "Webflow", "Framer"],
+    displayOrder: 3,
+    featured: false,
+  },
+];
